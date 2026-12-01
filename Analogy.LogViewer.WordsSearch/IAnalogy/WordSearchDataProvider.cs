@@ -58,7 +58,7 @@ namespace Analogy.LogViewer.WordsSearch.IAnalogy
         {
             //nop
         }
-        public async Task<IEnumerable<IAnalogyLogMessage>> Process(CancellationToken token, ILogMessageCreatedHandler messagesHandler)
+        public async Task<IEnumerable<IAnalogyLogMessage>> Process(ILogMessageCreatedHandler messagesHandler, CancellationToken token)
         {
             if (Settings.AllLoadedWords.Any())
             {
